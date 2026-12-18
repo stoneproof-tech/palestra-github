@@ -8,3 +8,7 @@ Repository di prova per imparare **GitHub** passo passo.
 - `promemoria.txt`: le regole da ricordare
 
 Autore: *Mario Rossi*
+
+## Contatti
+
+Scrivimi a: mario.rossi@example.com
