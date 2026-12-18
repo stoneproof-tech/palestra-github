@@ -1,2 +1,10 @@
 # palestra-github
-Repository di prova per imparare GitHub passo passo
+
+Repository di prova per imparare **GitHub** passo passo.
+
+## Cosa contiene
+
+- `docs/guida.md`: i miei appunti
+- `promemoria.txt`: le regole da ricordare
+
+Autore: *Mario Rossi*
