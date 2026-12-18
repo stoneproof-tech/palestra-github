@@ -1,0 +1,10 @@
+name: Saluto
+on: [push, workflow_dispatch]
+
+jobs:
+  saluta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Ciao! Il push è arrivato."
+      - run: ls -la
