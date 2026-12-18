@@ -1,0 +1,5 @@
+Promemoria per lo studio di GitHub
+
+1. Ogni modifica salvata e un commit.
+2. Lavora sempre su un branch separato.
+3. Apri una pull request per unire le modifiche.
