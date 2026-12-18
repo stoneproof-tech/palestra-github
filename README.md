@@ -1,6 +1,6 @@
 # palestra-github
 
-Benvenuto nel sito!
+Benvenuto nel sito e nella nuova pagina!
 
 ## Cosa contiene
 
