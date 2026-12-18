@@ -1,6 +1,6 @@
 # palestra-github
 
-Repository di prova per imparare **GitHub** passo passo.
+Benvenuto nel sito!
 
 ## Cosa contiene
 
